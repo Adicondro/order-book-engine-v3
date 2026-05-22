@@ -1,0 +1,13 @@
+# Replay practice with SEQ, MD, timestamps, aliases, and gap detection.
+# Run:
+#   ./cmake-build-debug/OrderBook_v3 replay examples/stepbystep_replay_gap.txt
+
+SEQ 1 100 LIMIT 401 B 10000 10
+SEQ 3 120 LIMIT 402 S 10005 5
+MD 4 140 ADD 403 S 10006 4
+MD 5 160 REPLACE 401 7
+MD 6 180 ADD 404 B 10005 6
+MD 7 200 DELETE 403
+SNAPSHOT
+PRINT_L3
+CHECK

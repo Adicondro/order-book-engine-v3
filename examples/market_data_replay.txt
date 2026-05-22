@@ -1,0 +1,15 @@
+# Market-data-style replay example.
+# Run:
+#   ./cmake-build-debug/OrderBook_v3 replay examples/market_data_replay.txt
+#
+# MD prefix format:
+#   MD <seq_no> <timestamp_ns> ADD     id B|S price qty
+#   MD <seq_no> <timestamp_ns> DELETE  id
+#   MD <seq_no> <timestamp_ns> REPLACE id qty
+
+MD 1 100 ADD 1 B 10000 10
+MD 2 120 ADD 2 S 10005 5
+MD 3 140 ADD 3 B 10005 7
+PRINT
+SNAPSHOT
+CHECK

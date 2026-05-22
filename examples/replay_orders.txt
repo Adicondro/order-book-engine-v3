@@ -1,0 +1,9 @@
+# Replay-mode example with sequence number and timestamp.
+# Run:
+#   ./cmake-build-debug/OrderBook_v3 replay examples/replay_orders.txt
+
+SEQ 1 100 LIMIT 1 B 10000 10
+SEQ 2 120 LIMIT 2 S 10005 5
+SEQ 3 140 LIMIT 3 B 10005 7
+PRINT
+CHECK

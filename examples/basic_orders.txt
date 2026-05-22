@@ -1,0 +1,10 @@
+# Basic file-mode example.
+# Run:
+#   ./cmake-build-debug/OrderBook_v3 file examples/basic_orders.txt
+
+LIMIT 1 B 10000 10
+LIMIT 2 S 10005 5
+LIMIT 3 B 10005 7
+PRINT
+PRINT_L3
+CHECK
